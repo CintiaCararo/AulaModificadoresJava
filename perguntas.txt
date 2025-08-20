@@ -1,0 +1,8 @@
+1. Considerando a classe Aluno, explique o que acontece quando tentamos acessar 
+cada um dos atributos da classe (nome, idade, curso e matricula) em cada um dos 
+dois pacotes (escola e externo). Descreva quais atributos são acessíveis em cada caso.
+
+2. Explique quais atributos da classe Funcionario podem ser acessados diretamente
+dentro da subclasse Gerente, considerando que ela está em outro pacote, e justifique
+sua resposta com base nos modificadores de acesso.
+
